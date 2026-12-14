@@ -1,0 +1,6 @@
+body{--bg:#0e0f13;--ink:#fff;--accent:#ffbf43;--on:#19130b;--line:#ffffff25;background:radial-gradient(ellipse at 76% 22%,#523120,transparent 33%),var(--bg)}
+.hero{display:grid;grid-template-columns:51% 49%;align-items:center;padding:68px 0}
+.fan{position:relative;aspect-ratio:1.2}.fan img{position:absolute;width:46%;top:12%;box-shadow:0 16px 40px #0009;outline:1px solid #ffffff42}
+.fan img:first-child{left:6%;transform:rotate(-12deg)}.fan img:nth-child(2){right:6%;transform:rotate(12deg)}.fan img:last-child{width:52%;left:24%;top:0}
+.go{border-radius:40px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:38px 0}.fan{width:92%;margin:14px auto}}
